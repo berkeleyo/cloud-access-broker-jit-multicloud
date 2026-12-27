@@ -1,9 +1,8 @@
-# Cloud Access Broker — Just-in-Time (JIT) Admin for Multi-Cloud (Azure • AWS • GCP) 🚀
+# Cloud Access Broker Reference — Just-in-Time (JIT) Admin for Multi-Cloud (Azure • AWS • GCP)
 
 ![Redaction](https://img.shields.io/badge/Redaction-No%20secrets%2C%20IPs%2C%20or%20tenant%20data-brightgreen?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Production%20Ready-1f6feb?style=for-the-badge)
 
-> **Concept:** A provider-agnostic **Cloud Access Broker** that delivers **time-bound, least-privilege** administrative access across **Azure**, **AWS**, and **GCP**.  
+> **Reference pattern:** A provider-agnostic **Cloud Access Broker** for time-bound, least-privilege administrative access across **Azure**, **AWS**, and **GCP**.  
 > Designed for environments where engineers require elevated access under controlled, auditable, and policy-driven conditions.
 
 ---
